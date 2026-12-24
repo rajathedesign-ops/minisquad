@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Mini Squad</title>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14163f;--sun:#ffd23f;--paper:#fff;--sky:#dcecff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:500 17px/1.6 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--sky) radial-gradient(#9fc2f5 1.5px,transparent 2px) 0 0/18px 18px}
+h1,h2,h3{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.03em;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(2.2rem,6vw,3.6rem)}h3{font-size:2rem}
+nav{position:sticky;top:0;z-index:5;background:var(--ink);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding:8px 4vw}
+nav a{color:#fff;text-decoration:none;font-weight:800}nav .logo{margin-right:auto;display:flex;align-items:center;gap:8px;font:1.6rem Bangers,Impact,sans-serif;color:var(--sun)}
+header{background:var(--ink);color:#fff;text-align:center;padding:24px 4vw 40px}header img{width:100%;max-width:1100px;border:5px solid var(--sun);border-radius:6px}
+section{max-width:1100px;margin:auto;padding:56px 4vw}
+.kid{display:grid;grid-template-columns:2fr 3fr;gap:24px;align-items:center;background:var(--paper);border:4px solid var(--ink);box-shadow:10px 10px 0 var(--c);padding:18px;margin-bottom:38px}
+.kid:nth-of-type(even) img{order:2}.kid img{width:100%;max-height:460px;object-fit:cover;object-position:top}
+.role{display:inline-block;background:var(--c);color:#fff;font-weight:800;padding:2px 12px;margin:0;transform:rotate(-1.5deg)}
+ul{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}li{border:2px solid var(--c);border-radius:20px;padding:0 12px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.box{background:var(--paper);border:4px solid var(--ink);padding:18px}
+button{font:800 1rem Nunito,sans-serif;background:var(--sun);color:var(--ink);border:3px solid var(--ink);border-radius:8px;padding:8px 14px;cursor:pointer;margin:3px}
+:focus-visible{outline:4px solid #ff5a36}
+#cards{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}#cards button{aspect-ratio:1;margin:0;padding:0;font-size:1.6rem;overflow:hidden}#cards img{width:100%;height:100%;object-fit:cover;object-position:top}
+.panel{min-height:150px;font-weight:800;display:flex;flex-direction:column;justify-content:space-between}.panel span{font-size:3rem;text-align:center}
+a{color:#1747a6}footer{background:var(--ink);color:#fff;text-align:center;padding:24px}
+@media(max-width:700px){.kid{grid-template-columns:1fr}.kid:nth-of-type(even) img{order:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><a class="logo" href="#top"><svg width="44" height="44" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 3 92 25v48L50 97 8 73V25z" fill="#ffd23f" stroke="#fff" stroke-width="5"/><path d="M58 12 26 56h20l-6 32 34-47H53z" fill="#d6213c" stroke="#14163f" stroke-width="4"/></svg>Mini Squad</a><a href="#heroes">Heroes</a><a href="#learn">Learn</a><a href="#games">Games</a><a href="#comics">Comics</a></nav>
+<header id="top"><h1 style="font-size:clamp(2.4rem,8vw,5rem);color:var(--sun)">Six friends. One squad.</h1><p>Detectives, spell-casters, shield bearers and wall climbers, ready for adventure.</p><img src="images/squad.jpg" alt="The Mini Squad in superhero costumes"></header>
+<main><section id="heroes"><h2>Meet the heroes</h2><article class="kid" id="riyansika" style="--c:#f5b700"><img src="images/riyansika.jpg" alt="Riyansika in a superhero costume" loading="lazy"><div><h3>Riyansika</h3><p class="role">The Night Detective</p><p>Riyansika notices what everyone else walks past: a muddy footprint, a moved chair, a biscuit crumb where no biscuit should be. She studies the clues like a scientist, thinks three moves ahead and leads the squad with a calm plan. When a mystery looks impossible, she just smiles and opens her notebook.</p><ul><li>Clue spotting</li><li>Science</li><li>Planning</li></ul></div></article><article class="kid" id="akhil" style="--c:#1f9d60"><img src="images/akhil.jpg" alt="Akhil in a superhero costume" loading="lazy"><div><h3>Akhil</h3><p class="role">The Emerald Sorcerer</p><p>Akhil is a master of spells and clever tricks. He can conjure decoy doubles, raise glowing shields and use his healing magic to get a tired teammate back on their feet. A skilled swordsman and a sharp thinker, he studies hard because great magic needs great patience.</p><ul><li>Magic</li><li>Strategy</li><li>Sword skills</li></ul></div></article><article class="kid" id="avanith" style="--c:#2563c9"><img src="images/avanith.jpg" alt="Avanith in a superhero costume" loading="lazy"><div><h3>Avanith</h3><p class="role">The Shield Captain</p><p>Avanith stands at the front so his friends feel safe behind him. Strong enough to hold back a helicopter at take-off, he is even stronger at keeping his word. His shield protects, his courage spreads, and he never leaves a teammate behind.</p><ul><li>Strength</li><li>Fairness</li><li>Teamwork</li></ul></div></article><article class="kid" id="rajvika" style="--c:#d6213c"><img src="images/rajvika.jpg" alt="Rajvika in a superhero costume" loading="lazy"><div><h3>Rajvika</h3><p class="role">The Hex Weaver</p><p>With a swirl of scarlet light, Rajvika builds barriers, opens portals and lets her spirit scout ahead. She has studied the oldest spellbooks and knows that real power means staying in control. Her imagination can turn a dead end into a doorway.</p><ul><li>Force fields</li><li>Teleporting</li><li>Imagination</li></ul></div></article><article class="kid" id="angelina" style="--c:#a3244f"><img src="images/angelina.jpg" alt="Angelina in a superhero costume" loading="lazy"><div><h3>Angelina</h3><p class="role">The Fearless Guardian</p><p>Angelina is quick, strong and first to stand up to a bully. A trained hand-to-hand fighter, she uses her skills only to protect. She also speaks many languages, so anyone who needs help can be understood.</p><ul><li>Speed</li><li>Languages</li><li>Bravery</li></ul></div></article><article class="kid" id="rudransh" style="--c:#c2410c"><img src="images/rudransh.jpg" alt="Rudransh in a superhero costume" loading="lazy"><div><h3>Rudransh</h3><p class="role">The Iron Spider</p><p>Rudransh flips, leaps and climbs walls where others see only bricks. His tingling danger sense warns him early, and four golden mechanical arms give him a hand (or four). Fast feet and a kind heart make him the squad's rescue expert.</p><ul><li>Acrobatics</li><li>Wall climbing</li><li>Danger sense</li></ul></div></article></section>
+<section id="learn"><h2>Squad academy</h2><div class="grid">
+<div class="box"><h3>Detective lab</h3><p>Press your thumb on a pencil smudge, lift the print with clear tape and compare it with a friend's. Are any two the same?</p></div>
+<div class="box"><h3>Space facts</h3><p>A day on Venus is longer than its year. Sunlight takes about 8 minutes to reach Earth.</p></div>
+<div class="box"><h3>Say hello</h3><p>Kannada: Namaskara. Tamil: Vanakkam. Spanish: Hola. French: Bonjour. Japanese: Konnichiwa.</p></div>
+<div class="box"><h3>Animal powers</h3><p>Geckos climb glass using millions of tiny hairs. An octopus has three hearts.</p></div>
+<div class="box"><h3>Magic science</h3><p>With a grown-up, add vinegar to baking soda. The fizz is carbon dioxide gas.</p></div>
+<div class="box"><h3>Hero habits</h3><p>Drink water, move every day, tell the truth and ask for help when you need it.</p></div></div></section>
+<section id="games"><h2>Training games</h2><div class="grid">
+<div class="box"><h3>Find the pairs</h3><div id="cards"></div><p id="m" aria-live="polite"></p><button onclick="deal()">New game</button></div>
+<div class="box"><h3>Catch the star</h3><p>Tap the star as often as you can in 20 seconds.</p><div id="field" style="height:220px;position:relative;background:var(--ink)"><button id="star" aria-label="Star" style="position:absolute;left:40%;top:40%">⭐</button></div><p id="s" aria-live="polite">Tap the star to start.</p></div>
+<div class="box"><h3>Brain riddles</h3><p id="q"></p><div id="a"></div><p id="r" aria-live="polite"></p></div></div></section>
+<section id="comics"><h2>Comic corner</h2><h3>The case of the missing cake</h3><div class="grid">
+<div class="box panel"><span>🎂❓</span>The birthday cake is gone! Riyansika: “Nobody move. I see crumbs.”</div>
+<div class="box panel"><span>🐾🕷️</span>Rudransh climbs up high: “Tiny footprints, heading to the garden!”</div>
+<div class="box panel"><span>✨🛡️</span>Rajvika lights the way while Avanith gently lifts the old bench.</div>
+<div class="box panel"><span>🐶😋</span>A hungry puppy! Akhil conjures a new candle. Angelina: “Cake for everyone… except you, pup.”</div></div>
+<h3 style="margin-top:36px">More free reading</h3><p>Ask a grown-up before visiting another website.</p><div class="grid">
+<div class="box"><a href="https://storyweaver.org.in" target="_blank" rel="noopener">StoryWeaver</a><p>Free picture storybooks in many Indian and world languages.</p></div>
+<div class="box"><a href="https://kidsgen.com/comics" target="_blank" rel="noopener">KidsGen comics</a><p>Short comics for children.</p></div>
+<div class="box"><a href="https://freekidsbooks.org" target="_blank" rel="noopener">Free Kids Books</a><p>Downloadable children's books.</p></div></div></section></main>
+<footer>Mini Squad: be brave, be kind, stick together.</footer>
+<script>
+const $=i=>document.getElementById(i),names="riyansika akhil avanith rajvika angelina rudransh".split(" ");
+let open=[],found=0,tries=0,round=0;
+function deal(){const me=++round;open=[];found=tries=0;$("m").textContent="";$("cards").innerHTML="";
+const d=[...names,...names,"star","star","bolt","bolt"].slice(0,12);
+for(let i=d.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[d[i],d[j]]=[d[j],d[i]]}
+d.forEach(n=>{const b=document.createElement("button");b.textContent="?";b.setAttribute("aria-label","Hidden card");
+b.onclick=()=>{if(open.length>1||b.textContent!=="?")return;b.innerHTML=n=="star"?"⭐":n=="bolt"?"⚡":`<img src="images/${n}.jpg" alt="${n}">`;b.removeAttribute("aria-label");open.push([b,n]);
+if(open.length<2)return;tries++;if(open[0][1]==n){open=[];if(++found==6)$("m").textContent=`You won in ${tries} tries!`}else setTimeout(()=>{if(me!=round)return;open.forEach(([x])=>{x.textContent="?";x.setAttribute("aria-label","Hidden card")});open=[]},800)};$("cards").append(b)})}
+let score=0,left=0;
+$("star").onclick=e=>{if(!left){score=0;left=20;const t=setInterval(()=>{left--;$("s").textContent=left?`Score ${score} · ${left}s left`:`Time! You caught ${score}. Tap to play again.`;if(!left){clearInterval(t);$("star").disabled=true;setTimeout(()=>$("star").disabled=false,1500)}},1000)}score++;$("s").textContent=`Score ${score}`;e.target.style.left=Math.random()*80+"%";e.target.style.top=Math.random()*75+"%"};
+const Q=[["What has hands but cannot clap?",["A clock","A monkey","A glove"],0],["What gets wetter as it dries?",["The sun","A towel","A rock"],1],["Which planet is called the Red Planet?",["Venus","Jupiter","Mars"],2],["What is 7 × 8?",["54","56","64"],1]];
+let n=0;function ask(){const[q,o,c]=Q[n%Q.length];$("q").textContent=q;$("a").innerHTML="";o.forEach((t,i)=>{const b=document.createElement("button");b.textContent=t;b.onclick=()=>{if(i==c){$("r").textContent="Correct! Here's the next one.";n++;ask()}else $("r").textContent="Not yet, try again."};$("a").append(b)})}
+deal();ask();
+</script></body></html>
